@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <main>
+        <h1>Students' Results Checker</h1>
+
+        <section id="check-section">
+            <form id="check-results-form">
+                <div class="form-group">
+                    <label for="name" class="labelItems">
+                        Name: 
+                    </label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+
+                <br/>
+
+                <div class="form-group">
+                    <label for="mark" class="labelItems">
+                        Mark: 
+                    </label>
+                    <input type="text" id="mark" name="mark" required>
+                </div>
+
+                <br/>
+
+                <button type="submit">Check Results</button>
+            </form>
+
+            <div>
+                <h2>Result:</h2>
+                <p id="result"></p>
+            </div>
+        </section>
+
+        <section id="results-section">
+            <h2>List of students' results submitted</h2>
+
+            <ul id="results-list"></ul>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
